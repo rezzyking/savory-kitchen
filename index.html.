@@ -1,0 +1,1079 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Savory Kitchen | African Fusion Dining Lagos</title>
+
+<meta name="description" content="Discover contemporary African fusion dining at Savory Kitchen, Lagos. Explore our menu and enquire about reservations.">
+
+<meta name="theme-color" content="#10100d">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #10100d;
+  --surface: #191914;
+  --gold: #c8a46b;
+  --cream: #f5efe4;
+  --muted: #aaa69c;
+  --line: #ffffff18;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+.container {
+  width: 88%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #10100df5;
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar {
+  min-height: 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.brand small {
+  display: block;
+  font: 9px 'DM Sans', sans-serif;
+  letter-spacing: 4px;
+  color: var(--cream);
+  margin-top: 2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-links a {
+  color: var(--cream);
+  font-size: 12px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-cta {
+  border: 1px solid var(--gold);
+  padding: 12px 17px;
+  color: var(--gold) !important;
+}
+
+.menu-toggle {
+  display: none;
+  color: var(--gold);
+  background: transparent;
+  border: 0;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background:
+    linear-gradient(90deg,#10100df2 0%,#10100da8 55%,#10100d30 100%),
+    url('https://images.unsplash.com/photo-1547592180-85f173990554?w=1600')
+    center/cover;
+}
+
+.hero-content {
+  max-width: 750px;
+  padding: 90px 0;
+  animation: rise 1s ease;
+}
+
+.hero h1 {
+  font-size: clamp(48px,8vw,88px);
+  line-height: 1.08;
+  margin: 25px 0;
+}
+
+.hero p {
+  color: #d1cabe;
+  max-width: 520px;
+  line-height: 1.9;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 24px;
+  background: var(--gold);
+  color: #16130d;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  transition: .3s;
+  border: 1px solid var(--gold);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--gold);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--cream);
+  border-color: #ffffff70;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 100px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-title h2 {
+  font-size: clamp(35px,5vw,53px);
+  margin: 14px 0;
+}
+
+.section-title p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* INTRO */
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.intro-image {
+  height: 460px;
+  overflow: hidden;
+}
+
+.intro-image img {
+  height: 100%;
+  transition: .6s;
+}
+
+.intro-image:hover img {
+  transform: scale(1.05);
+}
+
+.intro-text h2 {
+  font-size: 45px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.intro-text p {
+  color: var(--muted);
+  line-height: 2;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+/* MENU */
+
+.menu-section {
+  background: var(--surface);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.food-card {
+  background: #10100d;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: .35s;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+}
+
+.food-image {
+  height: 235px;
+  overflow: hidden;
+}
+
+.food-image img {
+  height: 100%;
+  transition: .5s;
+}
+
+.food-card:hover img {
+  transform: scale(1.08);
+}
+
+.food-info {
+  padding: 24px;
+}
+
+.food-info h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.food-info p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 17px;
+}
+
+.food-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.order-link {
+  color: var(--cream);
+  font-size: 11px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 4px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+
+.gallery-grid img {
+  height: 250px;
+  transition: .4s;
+}
+
+.gallery-grid img:hover {
+  filter: brightness(.7);
+}
+
+/* EXPERIENCE */
+
+.experience {
+  background: linear-gradient(#10100dcc,#10100dcc),
+  url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400')
+  center/cover fixed;
+  text-align: center;
+}
+
+.experience h2 {
+  font-size: clamp(36px,6vw,60px);
+  margin: 20px auto;
+  max-width: 700px;
+}
+
+.experience p {
+  color: #d0c9bc;
+  font-size: 14px;
+  max-width: 550px;
+  margin: 0 auto 30px;
+  line-height: 1.9;
+}
+
+/* TESTIMONIALS */
+
+.reviews {
+  background: var(--surface);
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.review {
+  padding: 30px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+
+.stars {
+  color: var(--gold);
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.review p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.review h3 {
+  color: var(--gold);
+  font-size: 17px;
+  margin-top: 20px;
+}
+
+/* RESERVATIONS */
+
+.reservation {
+  background: #15140f;
+}
+
+.form-box {
+  max-width: 750px;
+  margin: auto;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: 35px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.field label {
+  display: block;
+  color: var(--gold);
+  font-size: 11px;
+  margin-bottom: 9px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--cream);
+  outline: none;
+}
+
+.field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.full {
+  grid-column: 1/-1;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: clamp(35px,6vw,55px);
+  margin: 18px 0;
+}
+
+.contact p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #090907;
+  padding: 50px 0 25px;
+  border-top: 1px solid var(--line);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-grid p,
+.footer-grid a {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2.2;
+  display: block;
+}
+
+.footer-grid h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+  font-size: 19px;
+}
+
+.copyright {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  text-align: center;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.copyright span {
+  color: var(--gold);
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  z-index: 50;
+  background: #20c56a;
+  color: white;
+  padding: 15px 19px;
+  border-radius: 40px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 5px 25px #0008;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 81px;
+    left: 0;
+    width: 100%;
+    background: #10100d;
+    padding: 25px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .menu-grid,
+  .review-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width:550px) {
+  .container {
+    width: 90%;
+  }
+
+  .hero {
+    min-height: 600px;
+    background-position: 60% center;
+  }
+
+  section {
+    padding: 75px 0;
+  }
+
+  .menu-grid,
+  .review-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 260px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full {
+    grid-column: auto;
+  }
+
+  .form-box {
+    padding: 22px;
+  }
+
+  .intro-image {
+    height: 320px;
+  }
+
+  .intro-text h2 {
+    font-size: 37px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .whatsapp {
+    bottom: 15px;
+    right: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#home" class="brand">
+      SAVORY KITCHEN
+      <small>AFRICAN FUSION</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+    aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#story">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="#reservation" class="nav-cta">RESERVE A TABLE</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">A Taste Of Modern Africa · Lagos</div>
+
+      <h1>
+        African Roots.<br>
+        <span class="gold">Global Flavours.</span>
+      </h1>
+
+      <p>
+        Experience the beauty of African cuisine
+        reimagined through creativity, culture and
+        exceptional culinary craftsmanship.
+      </p>
+
+      <div class="actions">
+        <a href="#menu" class="btn">DISCOVER OUR MENU</a>
+        <a href="#reservation" class="btn btn-outline">
+          BOOK YOUR EXPERIENCE
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+
+<section id="story">
+  <div class="container intro-grid reveal">
+
+    <div class="intro-image">
+      <img
+      src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900"
+      alt="Elegant restaurant dining">
+    </div>
+
+    <div class="intro-text">
+      <div class="eyebrow">Our Philosophy</div>
+
+      <h2>
+        Where African Heritage Meets
+        <span class="gold">Modern Creativity.</span>
+      </h2>
+
+      <p>
+        Savory Kitchen celebrates the rich culinary
+        heritage of Africa while embracing modern
+        cooking techniques and international flavours.
+      </p>
+
+      <p>
+        From familiar Nigerian favourites to exciting
+        contemporary combinations, every dish tells
+        a story of culture, creativity and passion.
+      </p>
+
+      <a href="#menu" class="btn">EXPLORE OUR STORY</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- MENU -->
+
+<section class="menu-section" id="menu">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <div class="eyebrow">Curated For You</div>
+      <h2>Our Signature Menu</h2>
+      <p>A celebration of African ingredients and bold flavours.</p>
+    </div>
+
+    <div class="menu-grid">
+
+      <article class="food-card reveal">
+        <div class="food-image">
+          <img
+          src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"
+          alt="Rice meal">
+        </div>
+        <div class="food-info">
+          <h3>Signature Jollof</h3>
+          <p>Richly seasoned Nigerian jollof served with a special house finish.</p>
+          <div class="food-bottom">
+            <span class="price">₦5,000</span>
+            <a class="order-link" href="#reservation">ORDER NOW →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card reveal">
+        <div class="food-image">
+          <img
+          src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=700"
+          alt="Grilled chicken">
+        </div>
+        <div class="food-info">
+          <h3>Grilled Chicken</h3>
+          <p>Juicy grilled chicken with aromatic African-inspired seasoning.</p>
+          <div class="food-bottom">
+            <span class="price">₦7,500</span>
+            <a class="order-link" href="#reservation">ORDER NOW →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="food-card reveal">
+        <div class="food-image">
+          <img
+          src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+          alt="African inspired meal">
+        </div>
+        <div class="food-info">
+          <h3>Fusion Platter</h3>
+          <p>A creative combination inspired by African culinary traditions.</p>
+          <div class="food-bottom">
+            <span class="price">₦9,000</span>
+            <a class="order-link" href="#reservation">ORDER NOW →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <div class="eyebrow">A Visual Experience</div>
+      <h2>From Our Kitchen</h2>
+      <p>Discover the atmosphere and flavours of Savory Kitchen.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700" alt="Fresh food">
+      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Prepared dish">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Restaurant interior">
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="experience">
+  <div class="container reveal">
+    <div class="eyebrow">More Than A Meal</div>
+    <h2>Every Plate Has A Story.</h2>
+    <p>
+      Celebrate good food, meaningful moments and
+      the unmistakable character of African hospitality.
+    </p>
+    <a href="#reservation" class="btn">EXPERIENCE SAVORY</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <div class="eyebrow">Guest Impressions</div>
+      <h2>Words From Our Guests</h2>
+      <p>Sample testimonial designs for this portfolio concept.</p>
+    </div>
+
+    <div class="review-grid">
+
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>
+          "The food presentation and atmosphere
+          made the whole experience special."
+        </p>
+        <h3>Guest Review</h3>
+      </div>
+
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>
+          "A creative take on familiar African flavours.
+          Beautifully presented."
+        </p>
+        <h3>Guest Review</h3>
+      </div>
+
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>
+          "A wonderful concept for anyone who enjoys
+          exploring different flavours."
+        </p>
+        <h3>Guest Review</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+
+<section class="reservation" id="reservation">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="eyebrow">Your Table Awaits</div>
+      <h2>Make A Reservation</h2>
+      <p>Send us your details to enquire about a reservation.</p>
+    </div>
+
+    <form class="form-box" id="bookingForm">
+
+      <div class="form-grid">
+
+        <div class="field">
+          <label for="name">YOUR NAME</label>
+          <input id="name" type="text" required
+          placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+          <label for="phone">PHONE NUMBER</label>
+          <input id="phone" type="tel" required
+          placeholder="Your phone number">
+        </div>
+
+        <div class="field">
+          <label for="date">PREFERRED DATE</label>
+          <input id="date" type="date" required>
+        </div>
+
+        <div class="field">
+          <label for="guests">NUMBER OF GUESTS</label>
+          <select id="guests" required>
+            <option value="">Select guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6+ Guests</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="message">SPECIAL REQUESTS</label>
+          <textarea id="message"
+          placeholder="Tell us about your preferences..."></textarea>
+        </div>
+
+        <div class="field full">
+          <button class="btn" type="submit">
+            SEND RESERVATION ENQUIRY
+          </button>
+        </div>
+
+      </div>
+    </form>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="eyebrow">Come Find Us</div>
+    <h2>Let's Make It <span class="gold">Memorable.</span></h2>
+    <p>Lagos, Nigeria · Contact us for enquiries and orders.</p>
+
+    <a href="https://wa.me/2348028603308"
+    target="_blank" class="btn">
+      CHAT WITH US
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <a href="#home" class="brand">SAVORY KITCHEN</a>
+        <p>
+          Modern African fusion dining.
+          Celebrating heritage, creativity and flavour.
+        </p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+
+      <div>
+        <h3>Visit</h3>
+        <p>Lagos, Nigeria</p>
+        <p>Contact us for enquiries.</p>
+        <a href="#reservation">Reservations</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Savory Kitchen. All rights reserved.
+      <br><br>
+      Concept website by <span>PixelBoost Websites</span>.
+    </div>
+
+  </div>
+</footer>
+
+<a href="https://wa.me/2348028603308"
+class="whatsapp" target="_blank">
+  WhatsApp Us
+</a>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = isOpen ? "×" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "☰";
+  });
+});
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+    }
+  });
+}, {threshold: 0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// RESERVATION FORM
+
+document.getElementById("bookingForm")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const date = document.getElementById("date").value;
+  const guests = document.getElementById("guests").value;
+  const message = document.getElementById("message").value;
+
+  const text =
+    "Hello Savory Kitchen! I would like to enquire about a reservation.%0A%0A" +
+    "Name: " + encodeURIComponent(name) +
+    "%0APhone: " + encodeURIComponent(phone) +
+    "%0ADate: " + encodeURIComponent(date) +
+    "%0AGuests: " + encodeURIComponent(guests) +
+    "%0ASpecial requests: " + encodeURIComponent(message);
+
+  window.open(
+    "https://wa.me/2348028603308?text=" + text,
+    "_blank"
+  );
+});
+
+</script>
+
+</body>
+</html>
